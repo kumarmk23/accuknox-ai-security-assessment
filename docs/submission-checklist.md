@@ -1,6 +1,6 @@
 # Submission checklist
 
-## Completed locally
+## Completed and published
 
 - [x] Books API ingestion with real Open Library run and duplicate rerun.
 - [x] Synthetic scores REST API, mean and labeled chart.
@@ -12,14 +12,13 @@
 - [x] Automated tests and example outputs.
 - [x] Transparent AI-assisted work statement.
 
+- [x] Historical Python and relational database links verified anonymously.
+- [x] New public assessment repository created; all three assignments published.
+
 ## Candidate actions remaining
 
 - [x] Candidate supplied revised recruiter wording allowing AI models; retain that message for reference.
 
 - [ ] Review every answer and code file; confirm the prior code is genuinely yours and distinguish assisted work.
-- [ ] Resolve the historical database-code requirement: a private example requires separate approval and reviewer access; public browser storage is not equivalent.
-- [x] New public assessment repository created under the candidate account.
-- [ ] Publish the reviewed assessment files and confirm contents; the repository initially contains only its generated README.
-- [ ] Push the reviewed files (the private study guide is ignored by Git); verify the repository URL and the prior-source links from an account with the intended reviewer permissions.
-- [ ] Independently record the required four-minute explanation. Upload your own video to Drive and confirm the reviewer can view it.
-- [ ] Complete the required name, email, contact number, updated résumé upload, GitHub URL, four-minute video Drive URL and current college status fields yourself. The form requires link-accessible résumé and video; check the permissions independently. Submit only after all approvals and access checks.
+- [ ] Independently prepare and record the four-minute explanation if still required. If requested, upload the video to Drive and confirm reviewer access.
+- [ ] Attach the latest résumé and send the assessment through the recruiter’s accepted Drive link, Word or PDF route, using your name for a document. If the original form is still required, complete its fields and check link permissions yourself. Submit only after your own review.

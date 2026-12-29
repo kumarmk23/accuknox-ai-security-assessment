@@ -78,4 +78,4 @@ python -m unittest discover -s tests -v
 - [Submission checklist](docs/submission-checklist.md)
 - The private study walkthrough is maintained separately and ignored by Git.
 
-The historical Python link is public. A public relational database example could not be verified; reviewer-approved access or an accepted alternative is still required. No private source is included. The video and form are the candidate’s responsibility.
+Both historical code examples are public and source-reviewed: [XSSense Python evaluator](https://github.com/kumarmk23/XSSense/blob/22f08e47ca63f2b763233564018c2e318b96cd8e/contextxss/core/evaluator.py) and [CipherWatch SQLAlchemy schema](https://github.com/kumarmk23/CipherWatch/blob/f744302ba5b4d15c2191de6988177e3c058fe284/backend/models.py). No prior project source is copied here. The candidate is responsible for review, any required video, résumé attachment and submission.

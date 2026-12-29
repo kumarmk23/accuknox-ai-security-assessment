@@ -8,10 +8,14 @@ Source review: 29 December 2026. Existing projects are distinct from this AI-ass
 
 The source includes a bounded thread pool, duplicate-work elimination, context-dependent response evaluation and stopping on a high-confidence heuristic. It is a substantive Python engineering example and is accessible without authenticating to GitHub. The heuristic does not prove browser execution; the project was source-reviewed, not run or benchmarked for this assessment.
 
-## 1.5 — Database example / access limitation
+## 1.5 — Public relational database example
 
-No directly comparable public SQL/ORM database implementation was verified across the six public repositories reviewed. The public [ShadowScript storage module](https://github.com/kumarmk23/ShadowScript/blob/eb10536580b0705f025090596aae40cb0f4eda06/src/storage/index.ts) implements persistent key-value browser storage for scan history and settings, but is not a relational database implementation. It is an honest persistence example only, not an equivalent answer to the database question.
+**CipherWatch — [backend/models.py](https://github.com/kumarmk23/CipherWatch/blob/f744302ba5b4d15c2191de6988177e3c058fe284/backend/models.py)**
 
-A stronger historical database example exists in a private repository. Its content and access are not included here. The candidate must obtain reviewer agreement to accept the public persistence example, provide another genuine public DB example, or arrange separately approved access to the private example. No new assessment code is represented as previous work.
+The SQLAlchemy schema defines four tables (users, log files, threats and IP reputation), with primary keys, unique constraints and foreign-key declarations linking users to uploaded logs and threats to log files. SQLite connections request write-ahead logging (WAL) and NORMAL synchronous mode. The user model hashes passwords with bcrypt.
 
-Source inspection confirms implementation exists, not sole authorship or performance. No private repository source has been copied into this assessment.
+Supporting implementation: [backend/parser.py](https://github.com/kumarmk23/CipherWatch/blob/f744302ba5b4d15c2191de6988177e3c058fe284/backend/parser.py) batches threat inserts and IP-reputation lookups, commits progress and final status, and attempts rollback on errors. [backend/routes/dashboard.py](https://github.com/kumarmk23/CipherWatch/blob/f744302ba5b4d15c2191de6988177e3c058fe284/backend/routes/dashboard.py) uses grouped SQLAlchemy queries for dashboard summaries.
+
+This is the strongest relational database example among the accessible source reviewed. The repository was made public by the candidate, and the pinned source links were checked without authentication. No source was copied into this assessment. This is a source review rather than a runtime benchmark or security audit: WAL does not eliminate all locking, and declaring foreign keys alone does not prove SQLite enforcement. The parser uses multiple commits, so a rollback cannot undo earlier committed batches.
+
+The existing project uses default development credentials in its setup script; it must not be treated as production-ready. Source inspection confirms implementation exists, not sole authorship or measured performance.
