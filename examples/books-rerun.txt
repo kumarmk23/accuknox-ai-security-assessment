@@ -1,0 +1,7 @@
+Received: 5; invalid: 0; inserted: 0; duplicates: 5
+Title | Author | First publication year
+Getting Started Becoming a Master Hacker | Occupytheweb | 2019
+Hackers | Steven Levy | 1984
+Hacking | Jon Erickson, Jon Erickson | 2003
+Hacking for Dummies | Kevin Beaver, Jutta Schmidt | 2004
+Social Engineering | Christopher Hadnagy | 2011

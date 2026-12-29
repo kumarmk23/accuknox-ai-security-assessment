@@ -1,0 +1,24 @@
+test_empty_api_response (test_assignment1.BooksTests.test_empty_api_response) ... ok
+test_http_error (test_assignment1.BooksTests.test_http_error) ... ok
+test_invalid_api_shape (test_assignment1.BooksTests.test_invalid_api_shape) ... ok
+test_invalid_json (test_assignment1.BooksTests.test_invalid_json) ... ok
+test_missing_duplicate_and_invalid_records (test_assignment1.BooksTests.test_missing_duplicate_and_invalid_records) ... ok
+test_bad_schema (test_assignment1.CSVTests.test_bad_schema) ... ok
+test_email_validation (test_assignment1.CSVTests.test_email_validation) ... ok
+test_parameterized_sql (test_assignment1.CSVTests.test_parameterized_sql) ... ok
+test_sample_and_rerun (test_assignment1.CSVTests.test_sample_and_rerun) ... ok
+test_duplicate_and_empty (test_assignment1.ScoresTests.test_duplicate_and_empty) ... ok
+test_invalid_scores (test_assignment1.ScoresTests.test_invalid_scores) ... ok
+test_real_loopback_http_and_chart (test_assignment1.ScoresTests.test_real_loopback_http_and_chart) ... 127.0.0.1 - - [29/Dec/2026 07:34:34] "GET /api/scores HTTP/1.1" 200 -
+127.0.0.1 - - [29/Dec/2026 07:34:34] code 404, message Use /api/scores
+127.0.0.1 - - [29/Dec/2026 07:34:34] "GET /api/scores/missing HTTP/1.1" 404 -
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.610s
+
+OK
+Received: 0; invalid: 0; inserted: 0; duplicates: 0
+Title | Author | First publication year
+Students: 5; average: 80.00/100
+Chart: /tmp/tmp_5yo0m8b/chart.png

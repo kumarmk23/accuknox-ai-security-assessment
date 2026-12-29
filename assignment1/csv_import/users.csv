@@ -1,0 +1,8 @@
+name,email
+Sample User One,one@example.com
+Sample User Two,two@example.com
+Duplicate sample,ONE@example.com
+Missing email,
+Bad email,not-an-email
+,missing-name@example.com
+"Sample O'Neil",three@example.org

@@ -1,0 +1,9 @@
+# Assumptions and limitations
+
+- Books: Open Library Search API returns work-level metadata. Use its stable work key for deduplication; first publication year is not a particular edition's year. Missing author/year are stored as NULL, displayed as Unknown; missing title/key invalidates a record. Existing records are preserved, not updated. No pagination beyond the requested 1–100 records. API results can change.
+- Scores: no official dataset/API was supplied; the included synthetic dataset (five anonymous IDs) is exposed via a local read-only REST endpoint. It is not external real student data. Scores are out of 100; duplicates and malformed records are treated as errors.
+- CSV: sample names are fictional; example.com/example.org are reserved domains. Validation is a practical limited syntax check, not proof of address deliverability. Email deduplication is intentionally case-insensitive for this exercise. Valid rows are imported, malformed rows rejected with line numbers; file-level syntax/header errors abort before insertion. This exercise is for small files.
+- SQLite databases and runtime outputs are ignored in Git, and recreated by run commands. No secret or real personal data should be committed. No external API keys required.
+- AI answers are conceptual designs, not deployed systems or measured benchmarks. Candidate ratings are explicitly C.
+- Prior source review was read-only; no claims of independent historical authorship, runtime security or measured performance beyond source evidence. The private database example requires separate approved access; its source is not included.
+- All new materials were prepared with ChatGPT assistance. The candidate supplied revised recruiter wording allowing AI models, while the older linked document still contains a prohibition. This project discloses AI assistance; candidate must retain the revised instructions and review and explain independently.

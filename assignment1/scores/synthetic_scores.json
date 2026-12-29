@@ -1,0 +1,7 @@
+{"dataset":"synthetic student test scores (out of 100)","students":[
+  {"student_id":"S01","score":78},
+  {"student_id":"S02","score":92},
+  {"student_id":"S03","score":65},
+  {"student_id":"S04","score":88},
+  {"student_id":"S05","score":77}
+]}
